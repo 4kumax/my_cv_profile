@@ -1,1 +1,7 @@
 .DS_Store
+# Локальная папка Vercel (настройки деплоя через CLI)
+.vercel
+# Зависимости и сборка
+node_modules
+dist
+.vscode

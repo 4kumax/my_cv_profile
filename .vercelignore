@@ -1,0 +1,4 @@
+# Исходники библиотеки smooth-scroll — на сайте используется только smooth-scroll.js в корне
+smooth-scroll/
+# Локальная конфигурация Vercel CLI
+.vercel

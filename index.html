@@ -1,7 +1,6 @@
 <html>
 <head>
 <title>CV Max Kuznetsoff</title>
-<link rel="stylesheet"  href="style.css">
 <link rel="stylesheet"  href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css">
 <script src="https://code.jquery.com/jquery-3.4.1.slim.min.js" ></script>
 <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" ></script>
@@ -15,9 +14,9 @@
 <section id = "header">
 <div class="container text-center">
 <div class="user-box">
-<img src="img/me1.jpg">
+<img src="/img/me1.jpg" alt="Max Kuznetsoff">
 <h1>Max Kuznetsoff</h1>
-<p>ML/DL Developer, Data Scientist</p>
+<p data-i18n="hero_role">ML/DL Developer, Data Scientist</p>
 
 </div>
 </div>
@@ -31,7 +30,7 @@
 <section id="user-info">
 <div class="nav-bar">
 <nav class="navbar navbar-expand-lg">
-  <a class="navbar-brand" href="#"><img src="img/maxlogo.jpg"></a>
+  <a class="navbar-brand" href="/"><img src="/img/maxlogo.jpg" alt="Logo"></a>
   <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
     <i class="fa fa-bars" ></i>
   </button>
@@ -39,19 +38,29 @@
   <div class="collapse navbar-collapse" id="navbarSupportedContent">
     <ul class="navbar-nav ml-auto">
       <li class="nav-item">
-        <a class="nav-link" href="#top">HOME </a>
+        <a class="nav-link" href="#top" data-i18n="nav_home">HOME</a>
       </li>
       <li class="nav-item">
-        <a class="nav-link" href="#about">ABOUT ME</a>
+        <a class="nav-link" href="#about" data-i18n="nav_about">ABOUT ME</a>
       </li>
       <li class="nav-item">
-        <a class="nav-link" href="#resume">RESUME</a>
+        <a class="nav-link" href="#resume" data-i18n="nav_resume">RESUME</a>
       </li>
       <li class="nav-item">
-        <a class="nav-link" href="#services">MY PROJECTS VIDEOS</a>
+        <a class="nav-link" href="#publications" data-i18n="nav_publications">PUBLICATIONS</a>
       </li>
       <li class="nav-item">
-        <a class="nav-link" href="#contact">CONTACT</a>
+        <a class="nav-link" href="#patents" data-i18n="nav_patents">PATENTS</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#services" data-i18n="nav_projects">MY PROJECTS VIDEOS</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="#contact" data-i18n="nav_contact">CONTACT</a>
+      </li>
+      <li class="nav-item lang-switcher">
+        <button class="lang-btn active" type="button" data-lang="en">EN</button>
+        <button class="lang-btn" type="button" data-lang="ru">RU</button>
       </li>
       
   </div>
@@ -61,34 +70,20 @@
 
 <div class="about container" id="about">
 	<div class="row">
-		<div class="col-md-6 text-center">
-			<img src="img/me2.jpg" class = "profile-img">		
-		</div>
-		<div class="col-md-6">
-			<h3>WHO AM I?</h3>
-			<p>Data scientist with 7 years of experience. Seeking to increase data efficiency for White Castle Capital Inc. Achievements include creating data regression models to predict company stock prices with 17% more accuracy than historical average. Achieved 14% improvement in investment returns across all clients. Highly skilled in machine learning, data visualization, and creative thinking.</p>
-			<div class="skills-bar">
-				<p>Research on Quantitative Investment Strategies Based on Deep Learning</p>
-				<div class="progress">
-					<div class="progress-bar" style="width: 95%;">95%</div>
-				</div>
-				<p>Development trading strategies and algorithms based on technical and fundamental analysis</p>
-				<div class="progress">
-					<div class="progress-bar" style="width: 100%;">100%</div>
-				</div>
-				<p>Development models that use non-price signals, such as news semantics, weather conditions, astrology etc.</p>
-				<div class="progress">
-					<div class="progress-bar" style="width: 95%;">95%</div>
-					</div>
-				<p>Recommendation system</p>
-				<div class="progress">
-					<div class="progress-bar" style="width: 70%;">70%</div>
-				</div>
-				<p>Computer vision</p>
-				<div class="progress">
-					<div class="progress-bar" style="width: 80%;">80%</div>
-				</div>
-				</div>
+			<div class="col-lg-5 col-md-6 text-center">
+				<img src="/img/me_eurochem.jpg" class="profile-img" alt="Profile">		
+			</div>
+		<div class="col-lg-7 col-md-6">
+			<h3 data-i18n="about_title">WHO AM I?</h3>
+			<p class="about-description" data-i18n="about_text">As an accomplished Team Lead in LLM/NLP with a decade of Data Science expertise, I bring a balanced mastery of classic machine learning, advanced recommendation systems, and the latest generative AI (GenAI) and large language model (LLM) technologies. My career is marked by the development of foundational ML solutions and trailblazing applications in GenAI, consistently delivering high-impact, data-driven insights and fostering personalized user engagement. I excel at leading and mentoring cross-functional teams, driving innovation, and harnessing state-of-the-art technologies to achieve transformative outcomes in NLP and beyond.</p>
+			<h5 class="about-focus-title" data-i18n="about_focus_title">Core Focus Areas</h5>
+			<div class="about-focus-grid">
+				<div class="about-focus-item" data-i18n="about_focus_1">LLM/NLP Strategy and Team Leadership</div>
+				<div class="about-focus-item" data-i18n="about_focus_2">Multi-agent Systems and Workflow Orchestration</div>
+				<div class="about-focus-item" data-i18n="about_focus_3">Enterprise RAG, Search, and Guardrails</div>
+				<div class="about-focus-item" data-i18n="about_focus_4">MLOps, CI/CD, Kubernetes, and Observability</div>
+				<div class="about-focus-item" data-i18n="about_focus_5">Speech AI and Document Automation</div>
+				<div class="about-focus-item" data-i18n="about_focus_6">Recommendations and Data-driven Decision Systems</div>
 			</div>
 		</div>
 	</div>
@@ -113,168 +108,226 @@
 	<div class="container">
 		<div class="row">
 			<div class="col-md-6">
-				<h3 class="text-center">My Experiences</h3>
+				<h3 class="text-center" data-i18n="resume_experience_title">My Experiences</h3>
 				<ul class="timeline">
 					<li>
-						<h4><span>2021 - </span> Senior Data Scientist </h4>
-						<p>Achievements</p>
-<p>Developed the nGENE intelligent platform using machine learning technologies for designing personalized diets based on the analysis of genomic data and gene expression using a unique author's methodology.</p>
-
-Built on Django<br>
-Containers: Docker<br>
-Databases: PostgreSQL, Redis<br>
-Proxy server: Traffic<br>
-Task queue: Celery, Flower<br>
-ML: PyTorch, Tensorflow, Keras<br>
-<p>NLP (WordCloud, NLTK),KMeans, PC, GN, T5, RandomForestClassifier, XGBClassifier, Transformers</p>
-
-							<b>Company</b> - nGENE.io <br>
-							<b>Duration</b> - 2yr [2021 to 2023]<br>
-							<b>Location</b> - Moscow, Russia
-							
-						</p>
+						<h4 data-i18n-html="exp1_title"><span>Feb 2024 - Present</span> LLM/NLP Team Lead</h4>
+						<div class="experience-body" data-i18n-html="exp1_body">
+							<p>Leading the LLM/NLP direction end-to-end: from concept to production.</p>
+							<ul>
+								<li><strong>Multi-agent platforms:</strong> LangGraph/A2A Bridge architecture, state machines, agent roles, escalation policies, observability.</li>
+								<li><strong>Enterprise RAG:</strong> bots integrated with ERP/ECM/HelpDesk, guardrails, quality evaluation, production monitoring.</li>
+							</ul>
+						</div>
+						<div class="experience-meta" data-i18n-html="exp1_meta"><b>EuroChem</b><br>Full-time · 2 yrs 11 mos · Remote<br><b>Role:</b> LLM/NLP Team Lead<br><b>Period:</b> Feb 2024 - Present · 2 yrs 1 mo</div>
 					</li>
 					<li>
-						<h4><span>2020 - 2022</span> Senior Data Scientist </h4>
-						<p>Achievements</p>
-1. Configured data migration<br>
-2. Found implicit patterns in the data<br>
-3. Built a classification model to determine the price trend based on factors of technical, fundamental and semantic analysis<br>
-<p>As a result, we received tools for selecting financial assets based on investment preferences</p>
-
-							<b>Company</b> - Manitorium Ltd <br>
-							<b>Duration</b> - 2yr [2020 to 2022]<br>
-							<b>Location</b> - Moscow, Russia
-							
-						</p>
+						<h4 data-i18n-html="exp2_title"><span>Apr 2023 - Feb 2024</span> Senior Data Scientist</h4>
+						<div class="experience-body" data-i18n-html="exp2_body">
+							<p>Built the "Digital Advisor for Urea Production" (state registration No. 2024685159) to stabilize and optimize urea workshop operations using ML.</p>
+							<ul>
+								<li><strong>Operational impact:</strong> stabilized synthesis mode and increased specific output by 1.5%.</li>
+								<li><strong>Real-time optimization:</strong> forecasting and control of key parameters to improve output and reduce ammonia consumption.</li>
+							</ul>
+						</div>
+						<div class="experience-meta" data-i18n-html="exp2_meta"><b>EuroChem</b><br>Full-time · 11 mos · Moscow, Russia<br><b>Role:</b> Senior Data Scientist<br><b>Period:</b> Apr 2023 - Feb 2024</div>
 					</li>
 					<li>
-						<h4><span>2017 - 2020</span> Data Scientist </h4>
-						<p>Fulfilled all data science duties for a capital management firm.</p>
-<p>Developed more than 100 trading strategies and algorithms based on technical analysis and fundamental analysis. </p>
-<p>Developed predictive systems based on machine learning tools that predicted stock price 17% better than traditional figures.</p>
-<p>Developed models that use non-price signals, such as news semantics, weather conditions, astrology etc.</p>
-<p>Achieved 14% better returns vs historical performance.</p>
-
-							<b>Company</b> - ForceAI Ltd <br>
-							<b>Duration</b> - 3yr [2017 to 2020]<br>
-							<b>Location</b> - Moscow, Russia
-							
-						</p>
+						<h4 data-i18n-html="exp3_title"><span>Jul 2021 - Apr 2023</span> Senior Data Scientist</h4>
+						<div class="experience-body" data-i18n-html="exp3_body">
+							<p>Designed the nGENE intelligent platform for personalized nutrition based on genomic and gene-expression data.</p>
+							<ul>
+								<li><strong>Platform:</strong> Django, Docker, PostgreSQL, Redis, Traefik, Celery, Flower.</li>
+								<li><strong>ML stack:</strong> PyTorch, TensorFlow, Keras.</li>
+							</ul>
+						</div>
+						<div class="experience-meta" data-i18n-html="exp3_meta"><b>NutriTech (nGENE.io)</b><br>Contract · 1 yr 10 mos · Israel · Hybrid<br><b>Role:</b> Senior Data Scientist<br><b>Period:</b> Jul 2021 - Apr 2023</div>
 					</li>
 					<li>
-						<h4><span>2017 - </span>  Junior Data Scientist </h4>
-						<p>Reduced call center costs by 8% by building a model and determining the optimal number of operators based on their workload and work schedule</p>
-							<b>Company</b> - ARC Europe (Russia) <br>
-							<b>Duration</b> - 1yr [2016 to 2017]<br>
-							<b>Location</b> - Moscow, Russia
-							
-						</p>
+						<h4 data-i18n-html="exp4_title"><span>Jun 2020 - Dec 2022</span> Senior Data Scientist</h4>
+						<div class="experience-body" data-i18n-html="exp4_body">
+							<p>Led data initiatives for investment analytics in a fully remote setup.</p>
+							<ul>
+								<li><strong>Data continuity:</strong> planned and delivered large-scale data migration with uninterrupted analytics operations.</li>
+								<li><strong>Forecasting:</strong> built a classification model combining technical, fundamental, and semantic signals for price trend prediction.</li>
+							</ul>
+						</div>
+						<div class="experience-meta" data-i18n-html="exp4_meta"><b>Manitorium</b><br>Full-time · 2 yrs 7 mos · Israel · Remote<br><b>Role:</b> Senior Data Scientist<br><b>Period:</b> Jun 2020 - Dec 2022</div>
 					</li>
 					<li>
-						<h4><span>2016 - </span>  ML/DL Developer</h4>
-						<p> Created two applications based on object recognition technology, augmented reality, and artificial intelligence.</p>
-<p>WineApp and Liberium - applications, created specifically for online stores is a new sales channel. Applications uses object recognition technology. This technology recognises the goods using the online store database and allows the user immediately to make a decision and buy it in one click
-</p>
-						<p>Machine Learning, Deep Learning, Augmented Reality<br>
-OpenCV, Unity, Vuforia, Theano, Caffe, TensorFlow, Keras
-C#, C++, Python, R, Lua, PHP, HTML <br>
-							<b>Company</b> - MANIX  <br>
-							<b>Duration</b> - 1yr [2012 to 2016]<br>
-							<b>Location</b> - Moscow, Russia
-							
-						</p>
+						<h4 data-i18n-html="exp5_title"><span>Oct 2017 - Jun 2020</span> Data Scientist</h4>
+						<div class="experience-body" data-i18n-html="exp5_body">
+							<p>Developed ML solutions for capital management and algorithmic decision-making.</p>
+							<ul>
+								<li><strong>Trading systems:</strong> created 100+ trading strategies based on technical and fundamental analysis.</li>
+								<li><strong>Performance:</strong> achieved 17% better stock-price forecasting accuracy and 14% return uplift versus historical baseline.</li>
+							</ul>
+						</div>
+						<div class="experience-meta" data-i18n-html="exp5_meta"><b>ForceAI</b><br>2 yrs 9 mos · United States<br><b>Role:</b> Data Scientist<br><b>Period:</b> Oct 2017 - Jun 2020</div>
+					</li>
+					<li>
+						<h4 data-i18n-html="exp6_title"><span>May 2016 - Oct 2017</span> Junior Data Scientist</h4>
+						<div class="experience-body" data-i18n-html="exp6_body">
+							<p>Optimized call-center operations using data science methods.</p>
+							<ul>
+								<li><strong>Cost optimization:</strong> reduced call-center costs by 8% through operator scheduling optimization.</li>
+								<li><strong>Operational analytics:</strong> used statistical analysis and ML to allocate resources more effectively.</li>
+							</ul>
+						</div>
+						<div class="experience-meta" data-i18n-html="exp6_meta"><b>ARC Europe</b><br>1 yr 6 mos<br><b>Role:</b> Junior Data Scientist<br><b>Period:</b> May 2016 - Oct 2017</div>
 					</li>
 				</ul>
 			</div>
-			<div class="col-md-6">
-				<h3 class="text-center">My Skills</h3>
-				<ul class="timeline">
-					<li>
-						<h4>Languages </h4>
-						
-							<b>Python</b>  <br>
-							<b>R</b><br>
-							<b>HTML</b>
-							
-						</p>
-					</li>
-					<li>
-						<h4>Databases</h4>
-						
-							<b>SQL</b>  <br>
-							<b>Redis</b> <br>
-							<b>PostgreSQL</b> <br>
-							<b>NoSQL</b> 
-							
-						</p>
-					</li>
-					<li>
-						<h4>Big Data Related Technologies </h4>
-						
-							<b>Spark</b>  <br>
-							<b>Hadoop</b><br>
-							<b>MapReduce</b>
-							
-						</p>
-					</li>
-					<li>
-						<h4>Visualization tools </h4>
-						
-							<b>Dash</b>  <br>
-							<b>D3</b><br>
-							<b>Tableau</b><br>
-							<b>ggplot</b>
-							
-						</p>
-					</li>
-					<li>
-						<h4>Python frameworks </h4>
-						
-							<b>Pandas</b>  <br>
-							<b>PyTorch</b><br>
-							<b>TensorFlow</b><br>
-							<b>Keras</b>
-							
-						</p>
-					</li>
-					
-							
-						</p>
-					</li>
-				</ul>
-				<h3 class="text-center">My Education</h3>
-				<ul class="timeline">
-					<li>
-						<h4><span>2004 - </span> MS of Economics and Finance </h4>
-					
-							<b>Institute</b> - NGSUEM <br>
-							<b>Session</b> - 5yr [1999 to 2004]<br>
-							<b>Aggregate</b> - 85.00%
-							
-						</p>
-					</li>
-					<li>
-						<h4><span>2017 - </span>  Machine Learning Online Courses</h4>
-						
-							<b>Institute</b> - Stanford University <br>
-							<b>Session</b> - 1yr [2017 to 2017]<br>
-							<b>Aggregate</b> - 95.00%
-							
-						</p>
-					</li>
-					
-							
-						</p>
-					</li>
-				</ul>
-			</div>
+				<div class="col-md-6">
+					<h3 class="text-center" data-i18n="skills_title">Core Skills</h3>
+					<ul class="timeline">
+						<li>
+							<h4 data-i18n="skill1_title">Leadership & Delivery</h4>
+							<div class="experience-body" data-i18n-html="skill1_body">
+								<ul>
+									<li>Team leadership, mentoring, hiring, and performance management.</li>
+									<li>Roadmapping, stakeholder alignment, and cross-functional delivery.</li>
+								</ul>
+							</div>
+						</li>
+						<li>
+							<h4 data-i18n="skill2_title">LLM/NLP & GenAI</h4>
+							<div class="experience-body" data-i18n-html="skill2_body">
+								<ul>
+									<li>Production-grade LLM applications for enterprise use cases.</li>
+									<li>Prompt design, evaluation loops, and safety/guardrails.</li>
+								</ul>
+							</div>
+						</li>
+						<li>
+							<h4 data-i18n="skill3_title">RAG, Search & Recommendations</h4>
+							<div class="experience-body" data-i18n-html="skill3_body">
+								<ul>
+									<li>RAG architectures, retrieval quality metrics, and monitoring.</li>
+									<li>Vector search with Milvus and recommendation systems.</li>
+								</ul>
+							</div>
+						</li>
+						<li>
+							<h4 data-i18n="skill4_title">MLOps & Platform Engineering</h4>
+							<div class="experience-body" data-i18n-html="skill4_body">
+								<ul>
+									<li>Microservices, CI/CD, Docker, Kubernetes, and observability.</li>
+									<li>Model/data versioning, feature stores, and production monitoring.</li>
+								</ul>
+							</div>
+						</li>
+						<li>
+							<h4 data-i18n="skill5_title">Architecture & Integrations</h4>
+							<div class="experience-body" data-i18n-html="skill5_body">
+								<ul>
+									<li>BPMN-to-pipeline orchestration and event-driven architecture.</li>
+									<li>Deep integrations with ERP, ECM, Jira, Service Desk, and CRM.</li>
+								</ul>
+							</div>
+						</li>
+						<li>
+							<h4 data-i18n="skill6_title">Core Stack</h4>
+							<div class="experience-body" data-i18n-html="skill6_body">
+								<ul>
+									<li>Python, SQL, FastAPI, LangGraph, PyTorch, TensorFlow.</li>
+									<li>PostgreSQL, Redis, Milvus, Airflow, Celery, Prometheus/Grafana.</li>
+								</ul>
+							</div>
+						</li>
+					</ul>
+					<h3 class="text-center" data-i18n="education_title">My Education</h3>
+					<ul class="timeline">
+						<li>
+							<h4 data-i18n-html="edu1_title"><span>1999 - 2004</span> Finance and Credit</h4>
+							<div class="experience-body" data-i18n-html="edu1_body">
+								<p><strong>Novosibirsk State University of Economics and Management (NSUEM)</strong></p>
+								<p>Finance and Credit, Diploma with honours</p>
+							</div>
+						</li>
+						<li>
+							<h4 data-i18n-html="edu2_title"><span>2017</span> Machine Learning Specialization</h4>
+							<div class="experience-body" data-i18n-html="edu2_body">
+								<p><strong>Stanford University (Online)</strong></p>
+								<p>Completed advanced machine learning coursework focused on core algorithms, model evaluation, and practical implementation.</p>
+							</div>
+						</li>
+					</ul>
+				</div>
 
 		</div>
 	
 </div>
 
 
+
+
+<!--------------------Publications----------------->
+<div class="resume" id="publications">
+	<div class="container">
+		<h3 class="text-center" data-i18n="publications_title">Publications</h3>
+		<ul class="timeline">
+			<li>
+				<h4 data-i18n-html="pub1_title"><span>2025</span> Using Machine Learning for the Discovery and Development of Multitarget Flavonoid-Based Functional Products in MASLD</h4>
+				<div class="experience-body" data-i18n-html="pub1_body">
+					<p><strong>Molecules</strong>, 2025, 30(21), 4159 · Oct 22, 2025</p>
+					<p><a href="https://www.mdpi.com/1420-3049/30/21/4159" target="_blank" rel="noopener noreferrer">https://www.mdpi.com/1420-3049/30/21/4159</a></p>
+				</div>
+			</li>
+			<li>
+				<h4 data-i18n-html="pub2_title"><span>2025</span> Development of a Predictive Model for the Biological Activity of Food and Microbial Metabolites Toward Estrogen Receptor Alpha (ERα) Using Machine Learning</h4>
+				<div class="experience-body" data-i18n-html="pub2_body">
+					<p><strong>Big Data and Cognitive Computing</strong>, 2025, 9(4), 86 · Apr 1, 2025</p>
+					<p><a href="https://www.mdpi.com/2504-2289/9/4/86" target="_blank" rel="noopener noreferrer">https://www.mdpi.com/2504-2289/9/4/86</a></p>
+				</div>
+			</li>
+			<li>
+				<h4 data-i18n-html="pub3_title"><span>2025</span> Using Neural Networks to Forecast the Metabolic Profile of Food Products</h4>
+				<div class="experience-body" data-i18n-html="pub3_body">
+					<p><strong>Engineering and Technology of Food Production</strong>, Proceedings of the 16th International Scientific and Technical Conference, Mogilev, 2025</p>
+					<p>Publisher: Belarusian State University of Food and Chemical Technologies, Mogilev</p>
+					<p><a href="https://www.elibrary.ru/mvbmef" target="_blank" rel="noopener noreferrer">https://www.elibrary.ru/mvbmef</a></p>
+				</div>
+			</li>
+			<li>
+				<h4 data-i18n-html="pub4_title"><span>2024</span> Development of a Method for Designing Personalized Nutrition Plans Based on Metagenomic Analysis of Human Microbiota</h4>
+				<div class="experience-body" data-i18n-html="pub4_body">
+					<p><strong>Trajectories of Technological Development</strong>, ISSN: 2782-3555 · Oct 1, 2024</p>
+					<p><a href="https://www.elibrary.ru/cmrrpp" target="_blank" rel="noopener noreferrer">https://www.elibrary.ru/cmrrpp</a></p>
+				</div>
+			</li>
+			<li>
+				<h4 data-i18n-html="pub5_title"><span>2024</span> Transforming Nutrition and Food Quality Through Artificial Intelligence: Current Trends and Future Perspectives</h4>
+				<div class="experience-body" data-i18n-html="pub5_body">
+					<p><strong>Plekhanov Russian University of Economics</strong> · Mar 19, 2024</p>
+					<p><a href="https://www.elibrary.ru/wvsmdm" target="_blank" rel="noopener noreferrer">https://www.elibrary.ru/wvsmdm</a></p>
+				</div>
+			</li>
+		</ul>
+	</div>
+</div>
+
+
+<!--------------------Patents----------------->
+<div class="resume patents-section" id="patents">
+	<div class="container">
+		<h3 class="text-center" data-i18n="patents_title">Patents</h3>
+		<ul class="timeline">
+			<li>
+				<h4 data-i18n-html="patent1_title"><span>2024</span> State Registration Certificate for Software</h4>
+				<div class="experience-body patent-layout">
+					<div class="patent-text" data-i18n-html="patent1_body">
+						<p><strong>State registration certificate for software:</strong> No. 2024685159</p>
+						<p><strong>Program title:</strong> Digital Advisor for Urea Production in the Urea Synthesis Unit.</p>
+					</div>
+					<div class="patent-image-wrap">
+						<img src="/img/2024685159.jpeg" class="patent-image" alt="Patent Certificate 2024685159">
+					</div>
+				</div>
+			</li>
+		</ul>
+	</div>
+</div>
 
 
 <!--------------------Services----------------->
@@ -434,61 +487,38 @@ AR, Trade Bots, Stock Prices Prediction Systems</p>
 		<h1>Contact Me</h1>
 		<p class="text-center">You can contact me in any way convenient for you<br>
 including messengers Telegram and WhatsApp</p>
-		
-<div class="row">
-	<div class="col-md-4">
-		<i class="fa fa-phone">
-			<p>+7 906 730 70 10</p>
-			
-		</i>
-		
-	</div>
-<div class="col-md-4">
-		<i class="fa fa-envelope">
-			<p>max@forceai.ru</p>
-			
-		</i>
-		
-	</div>
-<div class="col-md-4">
-		<i class="fa fa-internet-explorer">
-			<p>www.maxkuznetsoff.com/cv.html</p>
-			
-		</i>
-		
-	</div>
+
+<div class="contact-grid">
+	<a class="contact-card" href="tel:+79067307010">
+		<i class="fa fa-phone"></i>
+		<p class="contact-label">Phone</p>
+		<p class="contact-value">+7 906 730 70 10</p>
+	</a>
+	<a class="contact-card" href="mailto:maxkuznetsov@me.com">
+		<i class="fa fa-envelope"></i>
+		<p class="contact-label">Email</p>
+		<p class="contact-value">maxkuznetsov@me.com</p>
+	</a>
+		<a class="contact-card" href="https://maxkuznetsoff.com" target="_blank" rel="noopener noreferrer">
+			<i class="fa fa-internet-explorer"></i>
+			<p class="contact-label">Website</p>
+			<p class="contact-value">maxkuznetsoff.com</p>
+		</a>
 </div>
+<div class="contact-actions">
 <button type="button" class="btn btn-primary"><i class="fa fa-download"></i>
 	Resume</button>
 <button type="button" class="btn btn-primary"><i class="fa fa-rocket"></i>Hire Me</button>
+</div>
 </div>
 <div class="footer text-center">
 <p>Made with<i class="fa fa-heart-o"></i>by Max Kuznetsoff</p>
 </div>
 </div>
 </section>
-<!----------------------Smooth Scroll------------------->
-<script src="smooth-scroll.js"></script>
-<script>
-	var scroll = new SmoothScroll('a[href*="#"]');
-</script>
-
+<script type="module" src="/src/main.ts"></script>
 </body>
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
